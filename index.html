@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Golden Oven - Freshly baked cakes, breads and pastries made with love.">
+    <title>The Golden Oven | Freshly Baked Happiness</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                THE <span>GOLDEN</span> OVEN.
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#products">Our Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#products" class="nav-order">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">FRESH FROM OUR OVEN</p>
+                <h1>Every Bite Tells<br>A <span>Sweet Story.</span></h1>
+                <p class="hero-description">
+                    Handmade with love, baked with passion.
+                    Discover the joy of freshly baked cakes,
+                    pastries and delicious treats.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Explore Our Menu</a>
+                    <a href="#about" class="btn btn-outline">Our Story</a>
+                </div>
+            </div>
+
+            <div class="hero-note">
+                <span>✦</span> Baked Fresh Every Day
+            </div>
+        </section>
+
+        <!-- Highlights -->
+        <section class="features container">
+            <div class="feature">
+                <span>🥐</span>
+                <h3>Freshly Baked</h3>
+                <p>Made fresh every morning.</p>
+            </div>
+            <div class="feature">
+                <span>❤️</span>
+                <h3>Made With Love</h3>
+                <p>Quality ingredients in every bite.</p>
+            </div>
+            <div class="feature">
+                <span>🎂</span>
+                <h3>Custom Cakes</h3>
+                <p>Special treats for special moments.</p>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section-padding" id="about">
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900"
+                    alt="Freshly baked artisan bread"
+                    loading="lazy">
+                <div class="image-label">Freshness in Every Bite</div>
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">A LITTLE ABOUT US</p>
+                <h2>Baking Happiness,<br><span>One Treat at a Time.</span></h2>
+                <p>
+                    Welcome to The Golden Oven, where every recipe
+                    is created with passion and every treat is
+                    prepared with care.
+                </p>
+                <p>
+                    From delicious birthday cakes to freshly baked
+                    breads and delightful pastries, we believe
+                    every occasion deserves something special.
+                </p>
+                <a href="#contact" class="text-link">Visit Our Bakery →</a>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="products section-padding" id="products">
+            <div class="section-heading">
+                <p class="eyebrow">MADE FRESH FOR YOU</p>
+                <h2>Our Delicious <span>Menu</span></h2>
+                <p>Discover something special for every craving.</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cakes">Cakes</button>
+                <button class="filter-btn" data-filter="pastries">Pastries</button>
+                <button class="filter-btn" data-filter="breads">Breads</button>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                             alt="Chocolate celebration cake" loading="lazy">
+                        <span class="product-tag">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Dream Cake</h3>
+                        <p>Rich chocolate layers with creamy frosting.</p>
+                        <div class="product-bottom">
+                            <strong>₹650</strong>
+                            <button class="order-btn" data-product="Chocolate Dream Cake">
+                                Order →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=700"
+                             alt="Fresh strawberry cake" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Strawberry Delight</h3>
+                        <p>Soft vanilla cake with fresh strawberry flavour.</p>
+                        <div class="product-bottom">
+                            <strong>₹580</strong>
+                            <button class="order-btn" data-product="Strawberry Delight">
+                                Order →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="pastries">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700"
+                             alt="Fresh croissants" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Butter Croissant</h3>
+                        <p>Golden, flaky and deliciously buttery.</p>
+                        <div class="product-bottom">
+                            <strong>₹90</strong>
+                            <button class="order-btn" data-product="Butter Croissant">
+                                Order →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="pastries">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700"
+                             alt="Creamy dessert pastry" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vanilla Cream Pastry</h3>
+                        <p>Light sponge with smooth vanilla cream.</p>
+                        <div class="product-bottom">
+                            <strong>₹80</strong>
+                            <button class="order-btn" data-product="Vanilla Cream Pastry">
+                                Order →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="breads">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=700"
+                             alt="Fresh artisan bread" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Bread</h3>
+                        <p>Freshly baked bread with a crispy crust.</p>
+                        <div class="product-bottom">
+                            <strong>₹120</strong>
+                            <button class="order-btn" data-product="Artisan Bread">
+                                Order →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700"
+                             alt="Chocolate brownie dessert" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Brownie</h3>
+                        <p>Soft, fudgy and full of chocolate flavour.</p>
+                        <div class="product-bottom">
+                            <strong>₹110</strong>
+                            <button class="order-btn" data-product="Chocolate Brownie">
+                                Order →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Special Banner -->
+        <section class="special-banner">
+            <div>
+                <p class="eyebrow">MADE FOR YOUR SPECIAL MOMENTS</p>
+                <h2>Celebrate Life With<br>Something Sweet.</h2>
+                <p>Custom cakes for birthdays, anniversaries and celebrations.</p>
+                <a href="#contact" class="btn btn-light">Enquire Now</a>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-padding">
+            <div class="section-heading">
+                <p class="eyebrow">HAPPY CUSTOMERS</p>
+                <h2>Sweet Words From <span>Our Customers</span></h2>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The chocolate cake was delicious and beautifully made!"</p>
+                    <h4>Priya S.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Fresh pastries and amazing taste. Loved the experience!"</p>
+                    <h4>Arun K.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Perfect birthday cake. Everyone at home loved it."</p>
+                    <h4>Divya R.</h4>
+                </div>
+            </div>
+            <p class="demo-disclaimer">
+                Demo testimonials – replace with genuine customer feedback before using for a real business.
+            </p>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section-padding" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+                <h2>Get In <span>Touch</span></h2>
+                <p>Have a question or want to order something special?</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <div>
+                        <span>📍</span>
+                        <div>
+                            <h3>Our Location</h3>
+                            <p>123 Bakery Street, Your City, Tamil Nadu</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <span>📞</span>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <span>🕒</span>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Monday – Sunday: 9 AM – 9 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <input type="text" id="customerName"
+                           placeholder="Your Name" required>
+
+                    <input type="tel" id="customerPhone"
+                           placeholder="Your Phone Number" required>
+
+                    <textarea id="customerMessage"
+                              placeholder="Your Message or Order Details"
+                              rows="5" required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Enquiry via WhatsApp →
+                    </button>
+
+                    <p class="form-note">
+                        This demo form opens WhatsApp with your enquiry.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    THE <span>GOLDEN</span> OVEN.
+                </a>
+                <p>Freshly baked happiness, every single day.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#products">Menu</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> The Golden Oven. Demo website.
+        </div>
+    </footer>
+
+    <a href="#" class="whatsapp-float" id="whatsappFloat"
+       aria-label="Chat on WhatsApp">☏</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
